@@ -1,7 +1,7 @@
 import heapq
 
 freq = {}
-with open('input.txt', 'r') as f:
+with open('real.input.txt', 'r') as f:
     for l in f.readlines():
         n = int(l)
         freq[n] = freq.get(n, 0) + 1
